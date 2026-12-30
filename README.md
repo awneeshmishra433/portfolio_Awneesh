@@ -1,6 +1,10 @@
 # Awneesh Mishra — Portfolio
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Portfolio-0070f3?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolioawneesh.vercel.app/)
+
 Personal software engineering & AI/ML portfolio built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS**.
+
+**Live Demo:** [portfolioawneesh.vercel.app](https://portfolioawneesh.vercel.app/).
 
 ## Highlights
 - **Fast startup & lightweight bundle** — zero Three.js / WebGL / heavy video bloat.
