@@ -83,7 +83,7 @@ export const PROFILE = {
   resumePath: "/Awneesh_Mishra_Resume.pdf",
   avatar: "/images/profile.jpg",
   bio: "B.Tech CSE student at Galgotias College (8.35 CGPA) focused on full-stack MERN development, Java & Spring Boot microservices, and AI/ML systems (LLM agents, RAG, and PyTorch) — backed by 500+ LeetCode problems solved in Java and Python.",
-  availability: "Open to SDE & AI/ML Internships · 2026",
+  availability: "Open to SDE & AI/ML Internships · 2027",
 } as const;
 
 export const SOCIAL_LINKS: SocialLink[] = [
